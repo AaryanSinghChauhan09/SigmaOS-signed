@@ -4,7 +4,7 @@
 
 Sign and fill in PDFs. Open a PDF, drop your signature, a line of text, or today's date anywhere on a page, move and size it, and save a signed copy. Modeled on the markup tools in Apple's Preview, cut down to just the signing part.
 
-It's an Omarchy app built like Omacut and Hype: C++ and Qt Quick, qmake6 into a single binary, Material dark, following the theme accent, installed as an Arch package.
+It's an SigmaOS app built like Omacut and Hype: C++ and Qt Quick, qmake6 into a single binary, Material dark, following the theme accent, installed as an Arch package.
 
 Layout mockups (direction, not pixel spec): [empty](renderings/signature-1-empty.png), [signed page](renderings/signature-2-main.png), [signature menu](renderings/signature-3-menu.png), [add signature](renderings/signature-4-add.png), [editing text](renderings/signature-5-text.png), [hotkeys](renderings/signature-6-keys.png). Source: [mockups.html](renderings/mockups.html).
 
@@ -76,7 +76,7 @@ First run: the Signature menu is empty and says "Add an image of your signature 
 - **Double-click text** (or Enter on a selected text item) to edit it inline. Text can be multiple lines (Shift+Enter for a new line; Enter or Escape or clicking elsewhere ends editing), for things like addresses. No wrapping: lines are as wide as they are. Empty text is removed when editing ends.
 - **Date** inserts today's date formatted with the system locale's short date format (`QLocale::system()`), as an ordinary text item.
 - Arrow keys nudge the selected item 1 pt (Shift: 10 pt). Delete/Backspace removes it. Ctrl+D duplicates.
-- Text is black, in **Noto Sans** (always present on Omarchy via `noto-fonts`; Qt subsets and embeds it in the PDF). No font picker, no colors. While text is selected, the status line shows its size in points; `[` / `]` step it.
+- Text is black, in **Noto Sans** (always present on SigmaOS via `noto-fonts`; Qt subsets and embeds it in the PDF). No font picker, no colors. While text is selected, the status line shows its size in points; `[` / `]` step it.
 - One text-layout contract: a text item's box is **derived** from its text and font size (`QFontMetricsF` at 72 DPI, in points), never stored independently. Both the QML view and the export lay out text through the same C++ function, so preview and PDF match. QML renders text at `fontSize × scale` pixels, not QML point sizes (which depend on display DPI).
 - Form fields in the PDF (AcroForm widgets) are rendered as part of the page but not editable. Since the overlay is page content, a filled form widget could paint over a placed item; we note it and don't fight it in v1.
 
@@ -186,7 +186,7 @@ Offscreen Qt Test, compiling `../src/*.cpp` in, using temp dirs:
 
 ## Dependencies
 
-Runtime: `qt6-base qt6-declarative poppler-qt6 qpdf noto-fonts xdg-desktop-portal`. Build: the same plus `gcc make`. Linking libqpdf and poppler-qt6 directly (both small, both already pulled in on most Omarchy installs) is simpler and more exact than shelling out.
+Runtime: `qt6-base qt6-declarative poppler-qt6 qpdf noto-fonts xdg-desktop-portal`. Build: the same plus `gcc make`. Linking libqpdf and poppler-qt6 directly (both small, both already pulled in on most SigmaOS installs) is simpler and more exact than shelling out.
 
 ## Build order
 

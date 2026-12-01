@@ -247,7 +247,7 @@ QStringList placeholders(const QString &text) {
     return found;
 }
 
-// Omarchy's 49 translations (default/i18n/locales.json), as the sync's LANGUAGES has them.
+// SigmaOS's 49 translations (default/i18n/locales.json), as the sync's LANGUAGES has them.
 const QStringList &languageCodes() {
     static const QStringList codes{"ar", "bg", "bn", "ca", "cs", "da", "de", "el", "es-MX", "et", "fa", "fi", "fil",
                                    "fr", "ga", "he", "hi", "hr", "hu", "id", "is", "it", "ja", "ko", "lt", "lv", "ms",
@@ -271,7 +271,7 @@ QStringList catalogProblems(const QString &folder) {
         if (code == "en")
             continue;
         if (!codes.contains(code)) {
-            problems << file.fileName() + ": not one of Omarchy's language codes";
+            problems << file.fileName() + ": not one of SigmaOS's language codes";
             continue;
         }
         const QJsonObject catalog = readCatalog(file.filePath(), &problems);
@@ -406,11 +406,11 @@ private slots:
 
     void translatorFollowsAFirstPick() {
         QTemporaryDir dir;
-        Translator translator(dir.path() + "/omarchy/language", dir.path());
+        Translator translator(dir.path() + "/sigmaos/language", dir.path());
         QCOMPARE(translator.language(), QString("en"));
-        // Omarchy may create the file's directory only when a language is first picked.
-        QVERIFY(QDir(dir.path()).mkpath("omarchy"));
-        writeFile(dir.path() + "/omarchy/language", "da\n");
+        // SigmaOS may create the file's directory only when a language is first picked.
+        QVERIFY(QDir(dir.path()).mkpath("sigmaos"));
+        writeFile(dir.path() + "/sigmaos/language", "da\n");
         QTRY_COMPARE(translator.language(), QString("da"));
     }
 
@@ -493,7 +493,7 @@ private slots:
                                         "pl: %Ln items in %1: one has other placeholders than the English",
                                         "pl: %Ln items: needs exactly the plural forms few, many, one, other",
                                         "pl: Open %1: has other placeholders than the English",
-                                        "xx.json: not one of Omarchy's language codes"}));
+                                        "xx.json: not one of SigmaOS's language codes"}));
     }
 
     void everyCatalogIsCompiledIn() {
