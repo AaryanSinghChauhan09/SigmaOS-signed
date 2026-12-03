@@ -62,7 +62,7 @@ jobs:
           ref: ${{ needs.prepare.outputs.sha }}
           persist-credentials: false
       - name: Install Muse
-        # Keep the pin in step with omacom/omarchy's i18n-sync workflow.
+        # Keep the pin in step with AaryanSinghChauhan09/sigmaos's i18n-sync workflow.
         run: |
           mkdir -p "$RUNNER_TEMP/muse-bin"
           curl --fail --silent --show-error --location https://api.meta.ai/muse-launcher.sh --output "$RUNNER_TEMP/muse-bin/muse"
