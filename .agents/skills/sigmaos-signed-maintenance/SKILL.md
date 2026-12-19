@@ -1,6 +1,6 @@
 ---
 name: sigmaos-signed-maintenance
-description: Maintain SigmaOS-signed (sigmaos): Maintain SigmaOS-signed implementation, tests, security, and SigmaOS fleet parity.
+description: "Maintain SigmaOS-signed (sigmaos): Maintain SigmaOS-signed implementation, tests, security, and SigmaOS fleet parity."
 ---
 
 # SigmaOS-signed Maintenance & Parity Skill
