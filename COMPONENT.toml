@@ -1,5 +1,6 @@
 [component]
 name = "signed"
+description = "> Forked from SigmaOS (MIT). See `SIGMAOS_FORK.md`"
 id = "sigmaos-signed"
 kind = "component"
 license = "GPL-3.0-or-later"
