@@ -1,6 +1,6 @@
 # SigmaOS-signed
 
-SigmaOS -signed component.
+> Forked from SigmaOS (MIT). See `SIGMAOS_FORK.md`.
 
 ## Overview
 
