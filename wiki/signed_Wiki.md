@@ -1,6 +1,6 @@
 # SigmaOS-signed Component Wiki
 
-SigmaOS SigmaOS-signed component
+PDF signing and form-filling component for SigmaOS — signatures, text, dates, optional certificate sealing
 
 ## Overview
 
