@@ -7,12 +7,12 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-signed
-- **Description:** SigmaOS component (fork of omacom/signed)
+- **Description:** PDF signing and form-filling component for SigmaOS — signatures, text, dates, optional certificate sealing
 - **Implementation:** 1 shell script(s), ~79 LOC
 - **Language:** shell · **Maturity:** implemented
 - **Tests:** `tests/` present · **CI workflows:** 2
-- **Last commit:** docs: refresh STATUS.md what's-next + skill maturity + generated snapshots (2026-12-21)
-- **Working tree:** 1 uncommitted change(s)
+- **Last commit:** docs: normalize fork attribution + refresh README/wiki identity (2026-12-21)
+- **Working tree:** clean
 
 ## Connection status
 
