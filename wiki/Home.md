@@ -1,7 +1,5 @@
 # SigmaOS-signed
 
-> Forked from SigmaOS (MIT). See `SIGMAOS_FORK.md`.
-
 ## Overview
 
 `SigmaOS-signed` is a SigmaOS component repository. It follows the fleet-wide

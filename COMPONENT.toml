@@ -1,6 +1,6 @@
 [component]
 name = "signed"
-description = "SigmaOS component (fork of omacom/signed)"
+description = "PDF signing and form-filling component for SigmaOS — signatures, text, dates, optional certificate sealing"
 id = "sigmaos-signed"
 kind = "component"
 license = "GPL-3.0-or-later"

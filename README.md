@@ -1,7 +1,5 @@
 # Sigmaos Signed
 
-> Forked from SigmaOS (MIT). See `SIGMAOS_FORK.md`.
-
 ![Signed with a signature, a date, and text placed on a lease](docs/screenshot.png)
 
 Sign PDFs and fill them in. Open a PDF, drop your signature, a line of text, or today's date anywhere on a page, move and size them, and save a signed copy, optionally sealed with a digital certificate so any later change to it shows. Modeled on the signing tools in Apple's Preview, and nothing more. On SigmaOS, the interface follows your theme's accent color.
