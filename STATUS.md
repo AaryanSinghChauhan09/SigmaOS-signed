@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Signed component for SigmaOS
+- **Description:** PDF signing and form-filling component for SigmaOS — signatures, text, dates, optional certificate sealing
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `signed` · Version `0.1.0` · Kind `component` · Category `sigmaos`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
