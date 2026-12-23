@@ -124,3 +124,7 @@ Related SigmaOS **Security** repositories:
 - [SigmaOS-security-hardening](https://github.com/AaryanSinghChauhan09/SigmaOS-security-hardening) — SigmaOS kernel & system security hardening
 - [SigmaOS-sec-audit](https://github.com/AaryanSinghChauhan09/SigmaOS-sec-audit) — SigmaOS security audit framework
 - [SigmaOS-openpgpkey](https://github.com/AaryanSinghChauhan09/SigmaOS-openpgpkey) — SigmaOS OpenPGP keyring management
+
+## Depends on
+
+- [SigmaOS-system](https://github.com/AaryanSinghChauhan09/SigmaOS-system) — Base system orchestration, process supervision, and resource management
