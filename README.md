@@ -121,9 +121,9 @@ Wiki documentation is available in the SigmaOS Wiki Staging repository:
 
 Related SigmaOS **Security** repositories:
 
-- [SigmaOS-security-hardening](https://github.com/AaryanSinghChauhan09/SigmaOS-security-hardening) — SigmaOS kernel & system security hardening
-- [SigmaOS-sec-audit](https://github.com/AaryanSinghChauhan09/SigmaOS-sec-audit) — SigmaOS security audit framework
-- [SigmaOS-openpgpkey](https://github.com/AaryanSinghChauhan09/SigmaOS-openpgpkey) — SigmaOS OpenPGP keyring management
+- [SigmaOS-security-hardening](https://github.com/AaryanSinghChauhan09/SigmaOS-security-hardening) — Security hardening, vulnerability auditing, and CIS/STIG compliance
+- [SigmaOS-sec-audit](https://github.com/AaryanSinghChauhan09/SigmaOS-sec-audit) — Cross-repo security audit scanner — severity counts, critical-finding detection, text report rendering
+- [SigmaOS-openpgpkey](https://github.com/AaryanSinghChauhan09/SigmaOS-openpgpkey) — OpenPGP key manager
 
 ## Depends on
 
