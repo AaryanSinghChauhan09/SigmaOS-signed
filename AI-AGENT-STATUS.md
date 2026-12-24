@@ -11,7 +11,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** 1 shell script(s), ~79 LOC
 - **Language:** python · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 2
-- **Last commit:** chore(manifest): backfill language field (2026-12-23)
+- **Last commit:** docs: update AI agent status, skills, README, and wiki (2026-12-24)
 - **Working tree:** clean
 
 ## Connection status
